@@ -4,15 +4,11 @@
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1200&color=22D3EE&center=true&vCenter=true&width=760&lines=I+build+ML+and+LLM+systems;Forecasting+%C2%B7+RAG+%C2%B7+Guardrails+%C2%B7+APIs;Then+I+measure+whether+they+work" alt="I build ML and LLM systems, then I measure whether they work"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1200&color=22D3EE&center=true&vCenter=true&width=760&lines=Machine+Learning+Engineer;LLM+and+RAG+Applications;Python+%C2%B7+APIs+%C2%B7+Deployment" alt="Machine Learning Engineer. LLM and RAG applications. Python, APIs and deployment."/>
 
 <br/>
 
-<a href="mailto:nasir.hussain.aiml@gmail.com"><img src="https://img.shields.io/badge/Email-0B1120?style=for-the-badge&logo=gmail&logoColor=22D3EE" alt="Email"/></a>&nbsp;<a href="https://www.linkedin.com/in/nasir-hussain-8b74673a0"><img src="https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge" alt="LinkedIn"/></a>&nbsp;<a href="https://github.com/ShahhNasir?tab=repositories"><img src="https://img.shields.io/badge/Projects-7E22CE?style=for-the-badge&logo=github&logoColor=white" alt="Projects"/></a>
-
-<br/><br/>
-
-<img src="assets/metrics.svg" width="100%" alt="41.1% forecast error, down from a 46.8% baseline. 87% churn precision at 22% recall. 17,000 requests a minute in a local load test with 0% failures."/>
+<a href="https://shahhnasir.github.io"><img src="https://img.shields.io/badge/Portfolio-0E7490?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>&nbsp;<a href="mailto:nasir.hussain.aiml@gmail.com"><img src="https://img.shields.io/badge/Email-0B1120?style=for-the-badge&logo=gmail&logoColor=22D3EE" alt="Email"/></a>&nbsp;<a href="https://www.linkedin.com/in/nasir-hussain-8b74673a0"><img src="https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge" alt="LinkedIn"/></a>&nbsp;<a href="https://github.com/ShahhNasir?tab=repositories"><img src="https://img.shields.io/badge/Projects-7E22CE?style=for-the-badge&logo=github&logoColor=white" alt="Projects"/></a>
 
 </div>
 
@@ -20,47 +16,17 @@
 
 <img src="assets/divider.svg" width="100%" height="6" alt=""/>
 
-<h2 align="center">🚀 Featured Projects</h2>
+## 👋 About Me
 
-<a href="https://github.com/ShahhNasir/retail-demand-forcasting"><img src="assets/card-retail.svg" width="100%" alt="Retail Demand Forecasting. Forecast error: same week last year 64.2%, last available week 46.8%, XGBoost v3 41.1%."/></a>
+I'm an AI engineer based in India. I like taking a problem all the way from raw data to something people can use.
 
-<details>
-<summary><b>How it was measured</b></summary>
-<br/>
-
-- Tested on 8 later weeks of the M5 Walmart dataset. I had looked at those weeks in earlier experiments, so they aren't a pristine test set.
-- Sales and price features use only data at least four weeks old, so the model can't see the future.
-- Full details are in the [model evaluation](https://github.com/ShahhNasir/retail-demand-forcasting/blob/main/docs/model_evaluation.md).
-
-</details>
+- 🤖 I build **machine learning models**, **LLM applications** and the **APIs** that run them
+- 🔭 I'm designing **KAVRO**, meant to become an autonomous software engineer
+- 🌱 I'm building the foundation of **[TenderLens](https://github.com/ShahhNasir/TenderLens)**, a tool to help Indian IT companies find government tenders
+- 🌐 See my work at **[shahhnasir.github.io](https://shahhnasir.github.io)**
+- 📫 Reach me at **nasir.hussain.aiml@gmail.com**
 
 <br/>
-
-<a href="https://github.com/ShahhNasir/Customer-Intelligence-Retention-Platform"><img src="assets/card-retention.svg" width="100%" alt="Customer Retention Platform. Predicts churn, retrieves the customer's history, recommends an action with an LLM, and runs three guardrail checks."/></a>
-
-<details>
-<summary><b>How it was measured</b></summary>
-<br/>
-
-- The 200,000 customer records are synthetic.
-- 87% precision at 22% recall is a deliberate choice, to avoid spending a limited retention budget on false alarms.
-- About 17,000 prediction requests a minute with 0% failures, load-tested with Locust on a local machine.
-
-</details>
-
-<br/>
-
-<a href="https://github.com/ShahhNasir/RAG"><img src="assets/card-rag.svg" width="100%" alt="RAG, Built Twice. Answers questions about PDF, Word, text and notebook files, with my own pipeline and a LangChain version."/></a>
-
-<br/><br/>
-
-<img src="assets/divider.svg" width="100%" height="6" alt=""/>
-
-<h2 align="center">🧠 What I'm Building Next</h2>
-
-<img src="assets/kavro.svg" width="100%" alt="KAVRO, my next flagship, at the design stage. Toward an autonomous software engineer that can understand, plan, build, test and verify."/>
-
-<br/><br/>
 
 <img src="assets/divider.svg" width="100%" height="6" alt=""/>
 
@@ -68,15 +34,72 @@
 
 <h2>⚡ Tech Stack</h2>
 
-<img src="https://skillicons.dev/icons?i=python,sklearn,pytorch,fastapi,postgres,mongodb,docker,aws,githubactions,git&theme=dark" alt="Python, scikit-learn, PyTorch, FastAPI, PostgreSQL, MongoDB, Docker, AWS, GitHub Actions, Git"/>
+<img src="https://skillicons.dev/icons?i=python,sklearn,tensorflow,pytorch,fastapi,flask,postgres,mongodb,docker,aws,git,github&theme=dark" alt="Python, scikit-learn, TensorFlow, PyTorch, FastAPI, Flask, PostgreSQL, MongoDB, Docker, AWS, Git, GitHub"/>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/XGBoost-0E7490?style=for-the-badge" alt="XGBoost"/>&nbsp;<img src="https://img.shields.io/badge/LangChain-1D4ED8?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain"/>&nbsp;<img src="https://img.shields.io/badge/FAISS-4338CA?style=for-the-badge" alt="FAISS"/>&nbsp;<img src="https://img.shields.io/badge/ChromaDB-6D28D9?style=for-the-badge" alt="ChromaDB"/>&nbsp;<img src="https://img.shields.io/badge/Hugging%20Face-7E22CE?style=for-the-badge&logo=huggingface&logoColor=white" alt="Hugging Face"/>
+<img src="https://img.shields.io/badge/LangChain-0E7490?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain"/>&nbsp;<img src="https://img.shields.io/badge/Hugging%20Face-1D4ED8?style=for-the-badge&logo=huggingface&logoColor=white" alt="Hugging Face"/>&nbsp;<img src="https://img.shields.io/badge/XGBoost-4338CA?style=for-the-badge" alt="XGBoost"/>&nbsp;<img src="https://img.shields.io/badge/MLflow-6D28D9?style=for-the-badge&logo=mlflow&logoColor=white" alt="MLflow"/>&nbsp;<img src="https://img.shields.io/badge/FAISS-7E22CE?style=for-the-badge" alt="FAISS"/>
 
-<br/><br/>
+</div>
+
+<br/>
 
 <img src="assets/divider.svg" width="100%" height="6" alt=""/>
+
+<h2 align="center">🚀 Projects</h2>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/ShahhNasir/Customer-Intelligence-Retention-Platform"><img src="assets/p-retention.svg" width="100%" alt="Customer Retention Platform"/></a>
+<h3><a href="https://github.com/ShahhNasir/Customer-Intelligence-Retention-Platform">Customer Retention Platform</a></h3>
+<p>Predicts which customers may leave, then uses an LLM to suggest how to keep them.</p>
+<p><sub><b>XGBoost · FAISS · PostgreSQL · FastAPI</b></sub></p>
+<p><a href="https://shahhnasir.github.io/demo.html#guardrails">▶ Live demo</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/ShahhNasir/RAG"><img src="assets/p-rag.svg" width="100%" alt="Document Q&amp;A with RAG"/></a>
+<h3><a href="https://github.com/ShahhNasir/RAG">Document Q&amp;A with RAG</a></h3>
+<p>Ask questions about your own PDF, Word, text and notebook files.</p>
+<p><sub><b>LangChain · ChromaDB · Groq · Streamlit</b></sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/ShahhNasir/SQL_Query_Generator"><img src="assets/p-sql.svg" width="100%" alt="Plain English to SQL"/></a>
+<h3><a href="https://github.com/ShahhNasir/SQL_Query_Generator">Plain English to SQL</a></h3>
+<p>Type a question in everyday language and get a SQL query back.</p>
+<p><sub><b>OpenAI API · LangChain · Streamlit</b></sub></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/ShahhNasir/Hotel-Reservations-Prediction"><img src="assets/p-hotel.svg" width="100%" alt="Hotel Cancellation Prediction"/></a>
+<h3><a href="https://github.com/ShahhNasir/Hotel-Reservations-Prediction">Hotel Cancellation Prediction</a></h3>
+<p>Predicts whether a hotel booking will be cancelled, with tracked experiments.</p>
+<p><sub><b>LightGBM · MLflow · Flask</b></sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/ShahhNasir/Vehicle_insurance_domain"><img src="assets/p-vehicle.svg" width="100%" alt="Vehicle Insurance Pipeline"/></a>
+<h3><a href="https://github.com/ShahhNasir/Vehicle_insurance_domain">Vehicle Insurance Pipeline</a></h3>
+<p>A full pipeline: load, validate, train, evaluate and serve.</p>
+<p><sub><b>scikit-learn · MongoDB · AWS S3 · Docker</b></sub></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/ShahhNasir/retail-demand-forcasting"><img src="assets/p-retail.svg" width="100%" alt="Retail Demand Forecasting"/></a>
+<h3><a href="https://github.com/ShahhNasir/retail-demand-forcasting">Retail Demand Forecasting</a></h3>
+<p>Forecasts weekly sales so shops can plan their stock.</p>
+<p><sub><b>XGBoost · pandas · FastAPI · Docker</b></sub></p>
+<p><a href="https://shahhnasir.github.io/demo.html">▶ Live demo</a></p>
+</td>
+</tr>
+</table>
+
+<br/>
+
+<img src="assets/divider.svg" width="100%" height="6" alt=""/>
+
+<div align="center">
 
 <h2>📊 GitHub Activity</h2>
 
