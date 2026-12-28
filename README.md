@@ -1,194 +1,67 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <img src="assets/hero-light.svg" width="100%" alt="Nasir Hussain, AI engineer. I build ML and LLM systems, then measure whether they work. 41.1% forecast error, down from a 46.8% baseline. 87% churn precision at 22% recall. 17,000 API requests per minute, load-tested locally with 0% failures.">
+</picture>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:0B1120,35:1E3A8A,70:2563EB,100:06B6D4&text=NASIR%20HUSSAIN&fontSize=54&fontColor=F8FAFC&fontAlign=50&fontAlignY=36&animation=fadeIn&desc=Applied%20AI%20Engineer%20%E2%80%A2%20LLM%20Engineer%20%E2%80%A2%20Machine%20Learning%20Engineer&descAlignY=58&descAlign=50" width="100%"/>
+<br>
 
-<br/>
+**[Email](mailto:nasir.hussain.aiml@gmail.com)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/nasir-hussain-8b74673a0)** &nbsp;·&nbsp; India
 
-<img src="assets/ai-os-logo.svg" width="72" height="72"/>
+I work mostly in Python, on forecasting, retrieval-augmented generation, and the APIs that serve them. Each project below reports its results along with their limits.
 
-<h3>AI OS — The Operating System for Artificial Intelligence</h3>
+## Retail demand forecasting
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=1400&color=67E8F9&center=true&vCenter=true&width=760&lines=Designing+production-grade+AI+systems;LLMs+%C2%B7+AI+Agents+%C2%B7+RAG+%C2%B7+Distributed+Infrastructure;Shipping+one+flagship+platform%2C+not+fifty+demos." />
+Weekly sales forecasts for **30,490 product-store combinations** in the M5 Walmart dataset, served through FastAPI and Docker.
 
-<br/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/forecast-dark.svg">
+  <img src="assets/forecast-light.svg" width="100%" alt="Forecast error (WAPE, lower is better): same week last year 64.2%, last available week 46.8%, XGBoost v2 41.4%, XGBoost v3 41.1%.">
+</picture>
 
-<a href="mailto:nasir.hussain.aiml@gmail.com"><img src="https://img.shields.io/badge/Email-0B1120?style=for-the-badge&logo=gmail&logoColor=22D3EE" /></a>
-<a href="https://www.linkedin.com/in"><img src="https://img.shields.io/badge/LinkedIn-0B1120?style=for-the-badge&logo=linkedin&logoColor=3B82F6" /></a>
-<a href="https://github.com/ShahhNasir"><img src="https://img.shields.io/badge/GitHub-0B1120?style=for-the-badge&logo=github&logoColor=A855F7" /></a>
+- **No peeking at the future:** sales and price features use only data at least four weeks old.
+- **Checked data:** 65,695,409 units sold, with daily and weekly totals matching exactly.
+- **Known limit:** I had looked at the evaluation weeks during earlier experiments, so they aren't a pristine test set.
 
-<sub>Hyderabad, India</sub>
+**[Code](https://github.com/ShahhNasir/retail-demand-forcasting)** &nbsp;·&nbsp; **[Model evaluation](https://github.com/ShahhNasir/retail-demand-forcasting/blob/main/docs/model_evaluation.md)** &nbsp;·&nbsp; **[Architecture](https://github.com/ShahhNasir/retail-demand-forcasting/blob/main/docs/architecture.md)**
 
-</div>
+## Customer retention platform
 
-<img src="assets/divider.svg" width="100%" height="6"/>
+Predicts which customers will leave, then uses an LLM to recommend what to do about it, based on each customer's own history.
 
-### About
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/guardrails-dark.svg">
+  <img src="assets/guardrails-light.svg" width="100%" alt="Three checks before a recommendation is shown: structure, dollar amounts found in the history, and an LLM fact check. In testing they caught an invented 20% discount.">
+</picture>
 
-I design and build production-grade AI systems — not notebooks, not demos. My work sits at the intersection of large language models, agentic architectures, retrieval infrastructure, and the backend/cloud engineering required to make all of it reliable at scale.
+- **Private by design:** each search covers one customer's records, out of 406,883 indexed interactions.
+- **A deliberate trade-off:** 87% precision at 22% recall, to avoid spending a limited retention budget on false alarms.
+- **Known limit:** the 200,000 customer records are synthetic, because I found no public churn dataset that large.
 
-I'd rather ship one system deep enough to survive contact with production than fifty projects that don't.
+**[Code and results](https://github.com/ShahhNasir/Customer-Intelligence-Retention-Platform)**
 
-<table>
-<tr><td><b>Role</b></td><td>Applied AI Engineer · ML Engineer · LLM Engineer</td></tr>
-<tr><td><b>Focus</b></td><td>Agentic systems, RAG infrastructure, AI platform engineering</td></tr>
-<tr><td><b>Based in</b></td><td>Hyderabad, India</td></tr>
-<tr><td><b>Currently building</b></td><td><a href="#ai-os">AI OS</a></td></tr>
-</table>
+## RAG, built twice
 
-<img src="assets/divider.svg" width="100%" height="6"/>
+A document question-answering app for PDF, Word, text and notebook files. I wrote the chunking, embedding, retrieval and generation steps by hand first, then rebuilt the pipeline in LangChain to see what the framework does for you.
 
-### Mission
+**[Code](https://github.com/ShahhNasir/RAG)**
 
-<div align="center">
+## Tools I've used in these projects
 
-> Build intelligent systems that solve real-world problems.
-
-</div>
-
-The goal isn't a bigger model — it's a system that reasons, retrieves, remembers, and holds up under real traffic, real failure modes, and real users.
-
-<img src="assets/divider.svg" width="100%" height="6"/>
-
-<h3 id="ai-os">AI OS</h3>
-
-<div align="center">
-<img src="assets/ai-os-card.svg" width="100%"/>
-</div>
-
-**AI OS** is an end-to-end applied AI platform — a single, unified system rather than a portfolio of disconnected demos. It brings together every layer a real AI product needs to run in production:
-
-| Layer | What it covers |
+| Area | Tools |
 |---|---|
-| **Reasoning** | Large language models, multi-agent orchestration, tool use |
-| **Knowledge** | Retrieval-augmented generation, embeddings, vector search, memory |
-| **Platform** | FastAPI services, async workflows, event streaming |
-| **Infrastructure** | Docker, Kubernetes, cloud-native deployment |
-| **Operations** | Evaluation harnesses, monitoring, observability, AI security |
+| **Machine learning** | XGBoost, scikit-learn, pandas, NumPy |
+| **LLMs and retrieval** | LangChain, FAISS, ChromaDB, Sentence Transformers, Groq |
+| **Backend and data** | FastAPI, Pydantic, PostgreSQL, SQLAlchemy |
+| **Running and testing** | Docker, pytest, Locust |
 
-<img src="assets/divider.svg" width="100%" height="6"/>
+## What's next
 
-### Architecture
+- **KAVRO:** my next flagship, meant to be an autonomous software engineer that plans, writes, tests and verifies its own changes. It's at the design stage, with no code yet.
+- **[TenderLens](https://github.com/ShahhNasir/TenderLens):** helps Indian IT companies find government tenders and check whether they qualify. The foundation is in progress.
 
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/architecture-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/architecture.svg">
-  <img src="assets/architecture.svg" width="100%" alt="AI OS system architecture"/>
-</picture>
-
-</div>
-
-Requests flow from the client through a FastAPI gateway into the **AI Agent Hub**, which orchestrates a Planner, Coder, and Research agent against a shared memory and RAG layer backed by a vector database. Postgres, Redis, and Kafka handle state, caching, and event streaming; every request is measured through evaluation and monitoring before the whole system ships on Docker + Kubernetes.
-
-<img src="assets/divider.svg" width="100%" height="6"/>
-
-### Tech Stack
-
-**Languages**
-
-<p align="left"><img src="https://skillicons.dev/icons?i=python,cpp,js,bash&theme=dark"/></p>
-
-**AI / ML**
-
-<p align="left"><img src="https://skillicons.dev/icons?i=pytorch,tensorflow&theme=dark"/>&nbsp;
-<img src="https://img.shields.io/badge/LangChain-1C1C1C?style=flat-square&logoColor=22D3EE"/>
-<img src="https://img.shields.io/badge/LangGraph-1C1C1C?style=flat-square&logoColor=22D3EE"/>
-<img src="https://img.shields.io/badge/LlamaIndex-1C1C1C?style=flat-square&logoColor=8B5CF6"/>
-<img src="https://img.shields.io/badge/Hugging%20Face-1C1C1C?style=flat-square&logoColor=A855F7"/>
-<img src="https://img.shields.io/badge/OpenAI%20API-1C1C1C?style=flat-square&logoColor=3B82F6"/></p>
-
-**Backend & Platform**
-
-<p align="left"><img src="https://skillicons.dev/icons?i=fastapi,nodejs,graphql&theme=dark"/></p>
-
-**Data & Retrieval**
-
-<p align="left"><img src="https://skillicons.dev/icons?i=postgres,redis,kafka&theme=dark"/>&nbsp;
-<img src="https://img.shields.io/badge/FAISS-1C1C1C?style=flat-square&logoColor=22D3EE"/>
-<img src="https://img.shields.io/badge/Qdrant-1C1C1C?style=flat-square&logoColor=3B82F6"/>
-<img src="https://img.shields.io/badge/pgvector-1C1C1C?style=flat-square&logoColor=A855F7"/></p>
-
-**Cloud & Infrastructure**
-
-<p align="left"><img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,gcp,githubactions,linux&theme=dark"/></p>
-
-<img src="assets/divider.svg" width="100%" height="6"/>
-
-### Currently Learning
-
-- Multi-agent orchestration patterns and inter-agent memory sharing
-- LLM inference optimization and self-hosted model serving
-- Evaluation-driven development for non-deterministic systems
-- Distributed event-driven architectures with Kafka
-
-<img src="assets/divider.svg" width="100%" height="6"/>
-
-### Roadmap
-
-<div align="center">
-<img src="assets/roadmap.svg" width="100%"/>
-</div>
-
-<img src="assets/divider.svg" width="100%" height="6"/>
-
-### Featured Technologies
-
-<div align="center">
-
-`FastAPI` · `LangGraph` · `RAG` · `Vector Search` · `PostgreSQL` · `Redis` · `Kafka` · `Docker` · `Kubernetes`
-
-</div>
-
-<img src="assets/divider.svg" width="100%" height="6"/>
-
-### GitHub Analytics
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=ShahhNasir&show_icons=true&hide_border=true&theme=tokyonight&bg_color=0B1120&title_color=67E8F9&icon_color=A855F7&text_color=CBD5E1"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShahhNasir&layout=compact&hide_border=true&theme=tokyonight&bg_color=0B1120&title_color=67E8F9&text_color=CBD5E1"/>
-
-<img src="https://streak-stats.demolab.com/?user=ShahhNasir&hide_border=true&theme=tokyonight&background=0B1120&ring=22D3EE&fire=A855F7&currStreakLabel=67E8F9"/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=ShahhNasir&theme=nord&no-frame=true&row=1&column=6&margin-w=8"/>
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ShahhNasir&theme=react-dark&bg_color=0B1120&color=67E8F9&line=3B82F6&point=A855F7&hide_border=true"/>
+<br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShahhNasir/ShahhNasir/output/assets/snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ShahhNasir/ShahhNasir/output/assets/snake.svg">
-  <img alt="contribution snake" src="https://raw.githubusercontent.com/ShahhNasir/ShahhNasir/output/assets/snake.svg" width="100%"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShahhNasir/ShahhNasir/output/snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/ShahhNasir/ShahhNasir/output/snake.svg" width="100%" alt="Animated snake moving across my GitHub contribution graph">
 </picture>
-
-<sub>Snake renders after <code>.github/workflows/snake.yml</code> runs once on the default branch.</sub>
-
-</div>
-
-<img src="assets/divider.svg" width="100%" height="6"/>
-
-### Contact
-
-<div align="center">
-
-<a href="mailto:nasirhussainshah174@gmail.com"><img src="https://skillicons.dev/icons?i=gmail&theme=dark"/></a>
-<a href="https://www.linkedin.com/in/nasir-hussain-8b74673a0"><img src="https://skillicons.dev/icons?i=linkedin&theme=dark"/></a>
-<a href="https://github.com/ShahhNasir"><img src="https://skillicons.dev/icons?i=github&theme=dark"/></a>
-
-</div>
-
-<img src="assets/divider.svg" width="100%" height="6"/>
-
-<div align="center">
-
-### Philosophy
-
-> Great AI engineers don't just train models — they build reliable, scalable, intelligent systems that hold up in the real world.
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:06B6D4,50:2563EB,100:0B1120&section=footer" width="100%"/>
-
-<sub>© 2026 Nasir Hussain — built and maintained as part of AI OS</sub>
-
-</div>
