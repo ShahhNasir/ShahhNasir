@@ -1,67 +1,98 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" width="100%" alt="Nasir Hussain, AI engineer. I build ML and LLM systems, then measure whether they work. 41.1% forecast error, down from a 46.8% baseline. 87% churn precision at 22% recall. 17,000 API requests per minute, load-tested locally with 0% failures.">
-</picture>
+<div align="center">
 
-<br>
+<img src="assets/hero.svg" width="100%" alt="Nasir Hussain. AI Engineer, Machine Learning, LLMs"/>
 
-**[Email](mailto:nasir.hussain.aiml@gmail.com)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/nasir-hussain-8b74673a0)** &nbsp;·&nbsp; India
+<br/><br/>
 
-I work mostly in Python, on forecasting, retrieval-augmented generation, and the APIs that serve them. Each project below reports its results along with their limits.
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1200&color=22D3EE&center=true&vCenter=true&width=760&lines=I+build+ML+and+LLM+systems;Forecasting+%C2%B7+RAG+%C2%B7+Guardrails+%C2%B7+APIs;Then+I+measure+whether+they+work" alt="I build ML and LLM systems, then I measure whether they work"/>
 
-## Retail demand forecasting
+<br/>
 
-Weekly sales forecasts for **30,490 product-store combinations** in the M5 Walmart dataset, served through FastAPI and Docker.
+<a href="mailto:nasir.hussain.aiml@gmail.com"><img src="https://img.shields.io/badge/Email-0B1120?style=for-the-badge&logo=gmail&logoColor=22D3EE" alt="Email"/></a>&nbsp;<a href="https://www.linkedin.com/in/nasir-hussain-8b74673a0"><img src="https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge" alt="LinkedIn"/></a>&nbsp;<a href="https://github.com/ShahhNasir?tab=repositories"><img src="https://img.shields.io/badge/Projects-7E22CE?style=for-the-badge&logo=github&logoColor=white" alt="Projects"/></a>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/forecast-dark.svg">
-  <img src="assets/forecast-light.svg" width="100%" alt="Forecast error (WAPE, lower is better): same week last year 64.2%, last available week 46.8%, XGBoost v2 41.4%, XGBoost v3 41.1%.">
-</picture>
+<br/><br/>
 
-- **No peeking at the future:** sales and price features use only data at least four weeks old.
-- **Checked data:** 65,695,409 units sold, with daily and weekly totals matching exactly.
-- **Known limit:** I had looked at the evaluation weeks during earlier experiments, so they aren't a pristine test set.
+<img src="assets/metrics.svg" width="100%" alt="41.1% forecast error, down from a 46.8% baseline. 87% churn precision at 22% recall. 17,000 requests a minute in a local load test with 0% failures."/>
 
-**[Code](https://github.com/ShahhNasir/retail-demand-forcasting)** &nbsp;·&nbsp; **[Model evaluation](https://github.com/ShahhNasir/retail-demand-forcasting/blob/main/docs/model_evaluation.md)** &nbsp;·&nbsp; **[Architecture](https://github.com/ShahhNasir/retail-demand-forcasting/blob/main/docs/architecture.md)**
+</div>
 
-## Customer retention platform
+<br/>
 
-Predicts which customers will leave, then uses an LLM to recommend what to do about it, based on each customer's own history.
+<img src="assets/divider.svg" width="100%" height="6" alt=""/>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/guardrails-dark.svg">
-  <img src="assets/guardrails-light.svg" width="100%" alt="Three checks before a recommendation is shown: structure, dollar amounts found in the history, and an LLM fact check. In testing they caught an invented 20% discount.">
-</picture>
+<h2 align="center">🚀 Featured Projects</h2>
 
-- **Private by design:** each search covers one customer's records, out of 406,883 indexed interactions.
-- **A deliberate trade-off:** 87% precision at 22% recall, to avoid spending a limited retention budget on false alarms.
-- **Known limit:** the 200,000 customer records are synthetic, because I found no public churn dataset that large.
+<a href="https://github.com/ShahhNasir/retail-demand-forcasting"><img src="assets/card-retail.svg" width="100%" alt="Retail Demand Forecasting. Forecast error: same week last year 64.2%, last available week 46.8%, XGBoost v3 41.1%."/></a>
 
-**[Code and results](https://github.com/ShahhNasir/Customer-Intelligence-Retention-Platform)**
+<details>
+<summary><b>How it was measured</b></summary>
+<br/>
 
-## RAG, built twice
+- Tested on 8 later weeks of the M5 Walmart dataset. I had looked at those weeks in earlier experiments, so they aren't a pristine test set.
+- Sales and price features use only data at least four weeks old, so the model can't see the future.
+- Full details are in the [model evaluation](https://github.com/ShahhNasir/retail-demand-forcasting/blob/main/docs/model_evaluation.md).
 
-A document question-answering app for PDF, Word, text and notebook files. I wrote the chunking, embedding, retrieval and generation steps by hand first, then rebuilt the pipeline in LangChain to see what the framework does for you.
+</details>
 
-**[Code](https://github.com/ShahhNasir/RAG)**
+<br/>
 
-## Tools I've used in these projects
+<a href="https://github.com/ShahhNasir/Customer-Intelligence-Retention-Platform"><img src="assets/card-retention.svg" width="100%" alt="Customer Retention Platform. Predicts churn, retrieves the customer's history, recommends an action with an LLM, and runs three guardrail checks."/></a>
 
-| Area | Tools |
-|---|---|
-| **Machine learning** | XGBoost, scikit-learn, pandas, NumPy |
-| **LLMs and retrieval** | LangChain, FAISS, ChromaDB, Sentence Transformers, Groq |
-| **Backend and data** | FastAPI, Pydantic, PostgreSQL, SQLAlchemy |
-| **Running and testing** | Docker, pytest, Locust |
+<details>
+<summary><b>How it was measured</b></summary>
+<br/>
 
-## What's next
+- The 200,000 customer records are synthetic.
+- 87% precision at 22% recall is a deliberate choice, to avoid spending a limited retention budget on false alarms.
+- About 17,000 prediction requests a minute with 0% failures, load-tested with Locust on a local machine.
 
-- **KAVRO:** my next flagship, meant to be an autonomous software engineer that plans, writes, tests and verifies its own changes. It's at the design stage, with no code yet.
-- **[TenderLens](https://github.com/ShahhNasir/TenderLens):** helps Indian IT companies find government tenders and check whether they qualify. The foundation is in progress.
+</details>
 
-<br>
+<br/>
+
+<a href="https://github.com/ShahhNasir/RAG"><img src="assets/card-rag.svg" width="100%" alt="RAG, Built Twice. Answers questions about PDF, Word, text and notebook files, with my own pipeline and a LangChain version."/></a>
+
+<br/><br/>
+
+<img src="assets/divider.svg" width="100%" height="6" alt=""/>
+
+<h2 align="center">🧠 What I'm Building Next</h2>
+
+<img src="assets/kavro.svg" width="100%" alt="KAVRO, my next flagship, at the design stage. Toward an autonomous software engineer that can understand, plan, build, test and verify."/>
+
+<br/><br/>
+
+<img src="assets/divider.svg" width="100%" height="6" alt=""/>
+
+<div align="center">
+
+<h2>⚡ Tech Stack</h2>
+
+<img src="https://skillicons.dev/icons?i=python,sklearn,pytorch,fastapi,postgres,mongodb,docker,aws,githubactions,git&theme=dark" alt="Python, scikit-learn, PyTorch, FastAPI, PostgreSQL, MongoDB, Docker, AWS, GitHub Actions, Git"/>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/XGBoost-0E7490?style=for-the-badge" alt="XGBoost"/>&nbsp;<img src="https://img.shields.io/badge/LangChain-1D4ED8?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain"/>&nbsp;<img src="https://img.shields.io/badge/FAISS-4338CA?style=for-the-badge" alt="FAISS"/>&nbsp;<img src="https://img.shields.io/badge/ChromaDB-6D28D9?style=for-the-badge" alt="ChromaDB"/>&nbsp;<img src="https://img.shields.io/badge/Hugging%20Face-7E22CE?style=for-the-badge&logo=huggingface&logoColor=white" alt="Hugging Face"/>
+
+<br/><br/>
+
+<img src="assets/divider.svg" width="100%" height="6" alt=""/>
+
+<h2>📊 GitHub Activity</h2>
+
+<img src="https://streak-stats.demolab.com/?user=ShahhNasir&hide_border=true&background=0B1120&ring=22D3EE&fire=A855F7&currStreakLabel=67E8F9&currStreakNum=F8FAFC&sideNums=F8FAFC&sideLabels=A9B8CE&dates=A9B8CE&border_radius=16" alt="Contribution streak"/>
+
+<br/><br/>
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ShahhNasir&bg_color=0B1120&color=67E8F9&line=3B82F6&point=A855F7&area=true&area_color=3B82F6&hide_border=true&radius=16" alt="Contribution activity graph"/>
+
+<br/><br/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShahhNasir/ShahhNasir/output/snake-dark.svg">
-  <img src="https://raw.githubusercontent.com/ShahhNasir/ShahhNasir/output/snake.svg" width="100%" alt="Animated snake moving across my GitHub contribution graph">
+  <img src="https://raw.githubusercontent.com/ShahhNasir/ShahhNasir/output/snake.svg" width="100%" alt="Snake moving across my contribution graph"/>
 </picture>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:06B6D4,50:2563EB,100:7E22CE&section=footer" width="100%" alt=""/>
+
+</div>
